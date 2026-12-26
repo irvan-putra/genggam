@@ -151,6 +151,10 @@ A public broker has no password: anyone can read these topics, or publish to the
 - **The phone can't open the phone page:** check the firewall prompt and that the Wi-Fi is set to **Private**.
 - **The online dashboard stays on "Waiting for votes...":** the laptop needs internet. Check that HiveMQ receives the data in its web client (https://www.hivemq.com/demos/websocket-client/) by subscribing to `irvan-putra/pythonid-10-2026/#`.
 
+## Roadmap
+
+- The phone demo's scripts are measured in a browser: `tools/coverage.mjs` loads the sensor page with a fake camera and microphone and a stub laptop end, and prints the ranges the demo actually runs (mic 4 of 4, camera 6 of 10, the page's own script 3 of 5 today). The devicemotion branch and the audio-graph paths a real phone takes are still unmeasured. [#1](https://github.com/irvan-putra/pythonid-10-2026/issues/1)
+
 ## Authorship
 
 The slides and demo code in this repository are AI-written. Irvan confirmed their AI-generated origin on 24 November 2026. This is an authorship disclosure, not a claim that he reviewed every file.
