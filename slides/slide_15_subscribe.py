@@ -1,7 +1,7 @@
 # AI-written demo code. Not everything has been reviewed by Irvan.
 import sys, json, time, collections, pandas as pd, streamlit as st, paho.mqtt.client as mqtt
 
-CLOUD = ("broker.hivemq.com", "irvan-putra/pythonid-10-2026/")
+CLOUD = ("broker.hivemq.com", "irvan-putra/genggam/")
 LOCAL = ("localhost", "pythonid/")
 BROKER, TOPIC = LOCAL if "--local" in sys.argv else CLOUD
 

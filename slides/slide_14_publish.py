@@ -11,7 +11,7 @@ laptop_show, laptop_update, transcript = whisper.show, yolo.update, []
 
 def publish(topic, data, retain=False):
     mqtt.publish(topic, data, retain)
-    cloud.publish(f"irvan-putra/pythonid-10-2026/{topic}", json.dumps(data), retain=retain)
+    cloud.publish(f"irvan-putra/genggam/{topic}", json.dumps(data), retain=retain)
 
 def show(subtitle, text):
     laptop_show(subtitle, text)

@@ -54,8 +54,8 @@ Slides 1 and 2 are plain laptop code. Later slides extend them by replacing thei
 
 ```
                                   laptop: Mosquitto                 internet: broker.hivemq.com
-Laptop or phone camera ──► YOLO ──► pythonid/votes   +  irvan-putra/pythonid-10-2026/votes  ──► dashboards
-Laptop or phone mic ──► Whisper ──► pythonid/speech  +  irvan-putra/pythonid-10-2026/speech ──► word clouds
+Laptop or phone camera ──► YOLO ──► pythonid/votes   +  irvan-putra/genggam/votes  ──► dashboards
+Laptop or phone mic ──► Whisper ──► pythonid/speech  +  irvan-putra/genggam/speech ──► word clouds
 Phone accelerometer (Termux) ─────► pythonid/sensor  ──► phone force in the presentation (stays on the laptop)
 ```
 
@@ -135,7 +135,7 @@ How the data gets there:
 - YOLO publishes a raw stream, one message per camera frame. The dashboard keeps one row per second for 10 minutes, so the history stays small however fast the camera runs.
 - The dashboard has one MQTT subscriber (`st.cache_resource`), shared by every phone viewing it.
 - Whisper publishes the whole transcript so far as a **retained** message. The broker keeps the last one and hands it to any subscriber that connects later, so the word cloud is complete even if the dashboard is first opened mid-talk.
-- `slides/slide_14_publish.py` sends the votes and speech to the laptop's broker and to the free public broker `broker.hivemq.com`, under `irvan-putra/pythonid-10-2026/` so they don't clash with other users. The phone sensor stays on the laptop.
+- `slides/slide_14_publish.py` sends the votes and speech to the laptop's broker and to the free public broker `broker.hivemq.com`, under `irvan-putra/genggam/` so they don't clash with other users. The phone sensor stays on the laptop.
 
 There are two copies of the same dashboard code. The online one reads the public broker. The one the presentation starts on the laptop gets `--local` and reads the laptop's broker, so it also works without internet; open it at http://localhost:8501.
 
@@ -149,7 +149,7 @@ A public broker has no password: anyone can read these topics, or publish to the
 - **The phone page's Start button does nothing:** the address in the Chrome flag must match the address bar exactly (`http://`, the IP and `:8000`).
 - **The phone page says `Error: Permission denied`:** check that Chrome **⋮ → Settings → Site settings → Camera** and **Microphone** are on, that Android **Settings → Apps → Chrome → Permissions** allows both, and on Samsung that **Camera access** and **Mic access** are on in Quick Settings. Then reopen the page and tap **Allow**.
 - **The phone can't open the phone page:** check the firewall prompt and that the Wi-Fi is set to **Private**.
-- **The online dashboard stays on "Waiting for votes...":** the laptop needs internet. Check that HiveMQ receives the data in its web client (https://www.hivemq.com/demos/websocket-client/) by subscribing to `irvan-putra/pythonid-10-2026/#`.
+- **The online dashboard stays on "Waiting for votes...":** the laptop needs internet. Check that HiveMQ receives the data in its web client (https://www.hivemq.com/demos/websocket-client/) by subscribing to `irvan-putra/genggam/#`.
 
 ## Roadmap
 
