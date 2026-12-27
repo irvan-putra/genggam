@@ -154,6 +154,7 @@ A public broker has no password: anyone can read these topics, or publish to the
 ## Roadmap
 
 - The phone demo's scripts are measured in a browser: `tools/coverage.mjs` loads the sensor page with a fake camera and microphone and a stub laptop end, and prints the ranges the demo actually runs (mic 4 of 4, camera 6 of 10, the page's own script 3 of 5 today). The devicemotion branch and the audio-graph paths a real phone takes are still unmeasured. [#1](https://github.com/irvan-putra/genggam/issues/1)
+- Mutation testing over the demo scripts: mutmut on every push over the lines a change touches, a weekly full report, and a floor that only rises. [#2](https://github.com/irvan-putra/pythonid-10-2026/issues/2)
 
 ## Authorship
 
