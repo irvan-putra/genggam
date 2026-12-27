@@ -1,6 +1,6 @@
 # Edge AI & Multimodal Applications in Python
 
-A minimal, self-reading ("quine-style") presentation built with **Tkinter**, **Faster-Whisper**, **Ultralytics YOLO11 Pose**, **MQTT**, **FastAPI**, and **Streamlit**, using a smartphone as a sensor. The AI and the phone sensors run on the laptop and the local Wi-Fi; the dashboard's data also goes to a free public MQTT broker, so the audience can follow it online at **https://pythonid-10-2026.streamlit.app**. If the internet drops, everything on the laptop keeps working.
+A minimal, self-reading ("quine-style") presentation built with **Tkinter**, **Faster-Whisper**, **Ultralytics YOLO11 Pose**, **MQTT**, **FastAPI**, and **Streamlit**, using a smartphone as a sensor. The AI and the phone sensors run on the laptop and the local Wi-Fi; the dashboard's data also goes to a free public MQTT broker, so the audience can follow it online at **https://genggam.streamlit.app**. If the internet drops, everything on the laptop keeps working.
 
 ## Slides
 
@@ -39,7 +39,7 @@ Slides 1 and 2 are plain laptop code. Later slides extend them by replacing thei
 | 12 | `slides/slide_12_phone_camera.py` | Receives the phone camera and replaces YOLO's `webcam` with a `PhoneCamera` that has the same `isOpened()` / `read()` |
 | 13 | `slides/slide_13_phone_camera.js` | The phone side: rotates each camera frame to match how the phone is held (from gravity, via `devicemotion`), then sends it as JPEG over the `/camera` WebSocket |
 | 14 | `slides/slide_14_streamlit.md` | What is Streamlit? From raw events to a dashboard |
-| 14 | `slides/slide_14_streamlit_qr.png` | QR code for the online dashboard, pythonid-10-2026.streamlit.app |
+| 14 | `slides/slide_14_streamlit_qr.png` | QR code for the online dashboard, genggam.streamlit.app |
 | 14 | `slides/slide_14_publish.py` | Wraps Whisper's `show()` and YOLO's `update()` to also publish the transcript and votes, to the laptop's broker and to the public `broker.hivemq.com` |
 | 15 | `slides/slide_15_subscribe.py` | The dashboard's MQTT subscriber on the public broker: keeps one row of votes per second for 10 minutes (Jakarta time), and the transcript |
 | 16 | `slides/slide_16_dashboard.py` | The Streamlit dashboard: hosted on Streamlit Community Cloud for the audience, and started by the presentation on the laptop with `--local` |
@@ -103,7 +103,7 @@ before every commit.
    python slide_7_termux.py <laptop-ip>
    ```
 4. **Slides 8–13 (phone camera and mic):** on the phone, open `http://<laptop-ip>:8000` in Chrome, tap **📷🎙 Start**, and allow the camera and microphone. While it streams, YOLO uses the phone camera and Whisper uses the phone mic; when the phone stops, both go back to the laptop's.
-5. **Slides 14–16 (dashboard):** the audience opens **https://pythonid-10-2026.streamlit.app** on their phones, over their own mobile data or any Wi-Fi.
+5. **Slides 14–16 (dashboard):** the audience opens **https://genggam.streamlit.app** on their phones, over their own mobile data or any Wi-Fi.
 6. The slides open full screen. To stop, close them with **Alt+F4**; this also stops Mosquitto, the phone server and the local dashboard.
 
 ### Controls

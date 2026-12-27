@@ -16,4 +16,4 @@ From raw events to a dashboard:
 Streamlit Community Cloud hosts it for free, straight from GitHub.
 It reads the data from the public MQTT broker on the internet.
 
-Here: open https://pythonid-10-2026.streamlit.app on your phone
+Here: open https://genggam.streamlit.app on your phone
