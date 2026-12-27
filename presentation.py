@@ -2,7 +2,7 @@
 import sys, pathlib, importlib, tkinter as tk, timer
 
 sys.path.insert(0, "slides")
-repo = "github.com/irvan-putra\n/pythonid-10-2026\n/blob/main/\n"
+repo = "github.com/irvan-putra\n/genggam\n/blob/main/\n"
 order = lambda path: (int(path.name.split("_")[1]), path.suffix == ".py", path.name)
 files = sorted(pathlib.Path("slides").glob("slide_*"), key=order)
 intro = sum(order(path)[0] == 0 for path in files)

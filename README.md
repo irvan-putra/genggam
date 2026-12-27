@@ -50,7 +50,7 @@ Slides 1 and 2 are plain laptop code. Later slides extend them by replacing thei
 | 21 | `slides/slide_21_fitrag.md` | FitRAG: RAG that learns from feedback |
 | 22 | `slides/slide_22_toolkit.md` | Free tools to start building today |
 | 23 | `slides/slide_23_thanks.md` | Thanks, questions and links |
-| 23 | `slides/slide_23_thanks_qr.png` | QR code for this repository, github.com/irvan-putra/pythonid-10-2026 |
+| 23 | `slides/slide_23_thanks_qr.png` | QR code for this repository, github.com/irvan-putra/genggam |
 
 ```
                                   laptop: Mosquitto                 internet: broker.hivemq.com
@@ -86,7 +86,7 @@ before every commit.
    python -m pip install paho-mqtt
    ```
    ```bash
-   curl -O https://raw.githubusercontent.com/irvan-putra/pythonid-10-2026/main/slides/slide_7_termux.py
+   curl -O https://raw.githubusercontent.com/irvan-putra/genggam/main/slides/slide_7_termux.py
    ```
 2. **Camera and mic:** phone browsers only allow them on secure pages (`https://` or `localhost`), even on your own Wi-Fi. In Chrome on the phone, open `chrome://flags/#unsafely-treat-insecure-origin-as-secure`, enable it, enter `http://<laptop-ip>:8000` (see below for the IP), and tap **Relaunch**.
 
@@ -153,7 +153,7 @@ A public broker has no password: anyone can read these topics, or publish to the
 
 ## Roadmap
 
-- The phone demo's scripts are measured in a browser: `tools/coverage.mjs` loads the sensor page with a fake camera and microphone and a stub laptop end, and prints the ranges the demo actually runs (mic 4 of 4, camera 6 of 10, the page's own script 3 of 5 today). The devicemotion branch and the audio-graph paths a real phone takes are still unmeasured. [#1](https://github.com/irvan-putra/pythonid-10-2026/issues/1)
+- The phone demo's scripts are measured in a browser: `tools/coverage.mjs` loads the sensor page with a fake camera and microphone and a stub laptop end, and prints the ranges the demo actually runs (mic 4 of 4, camera 6 of 10, the page's own script 3 of 5 today). The devicemotion branch and the audio-graph paths a real phone takes are still unmeasured. [#1](https://github.com/irvan-putra/genggam/issues/1)
 
 ## Authorship
 

@@ -201,7 +201,7 @@ const files = [...totals.entries()]
   .sort((a, b) => a.url.localeCompare(b.url));
 const covered = files.reduce((n, f) => n + f.covered, 0);
 const total = files.reduce((n, f) => n + f.total, 0);
-console.log(`browser coverage (pythonid-10-2026): ${files.length} scripts, ranges ${covered}/${total}`);
+console.log(`browser coverage (genggam): ${files.length} scripts, ranges ${covered}/${total}`);
 for (const f of files) console.log(`  ${new URL(f.url).pathname} ${f.covered}/${f.total}`);
 for (const error of result.consoleErrors) console.error(`page error: ${error}`);
 
