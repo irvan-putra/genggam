@@ -153,9 +153,16 @@ A public broker has no password: anyone can read these topics, or publish to the
 
 ## Roadmap
 
-- The phone demo's scripts are measured in a browser: `tools/coverage.mjs` loads the sensor page with a fake camera and microphone and a stub laptop end, and prints the ranges the demo actually runs (mic 4 of 4, camera 6 of 10, the page's own script 3 of 5 today). The devicemotion branch and the audio-graph paths a real phone takes are still unmeasured. [#1](https://github.com/irvan-putra/genggam/issues/1)
-- Mutation testing over the demo scripts: mutmut on every push over the lines a change touches, a weekly full report, and a floor that only rises. [#2](https://github.com/irvan-putra/pythonid-10-2026/issues/2)
-- **The three questions, applied to the demos the talk automates (idea).** Each demo automates a small piece of work, and [Yoga's three questions](https://vanipy.com/kaji/ai-subset-software-engineering/) are the per-demo check the talk does not make: whether it should be automated, what reliable and controllable mean when a phone is the sensor, and whether the audience is better off than with a recording. Nothing built. [#4](https://github.com/irvan-putra/genggam/issues/4)
+Open work, grouped by area. Each line is one issue and the issue holds the detail.
+
+**The app**
+
+- [Rename the Streamlit app so it serves at genggam.streamlit.app](https://github.com/irvan-putra/genggam/issues/3)
+
+**Coverage and checks**
+
+- [Coverage: measure the phone-sensor demo in a real browser, and close the gap](https://github.com/irvan-putra/genggam/issues/1)
+- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/genggam/issues/2)
 
 ## Authorship
 
