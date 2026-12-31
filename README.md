@@ -155,11 +155,11 @@ A public broker has no password: anyone can read these topics, or publish to the
 
 Open work, grouped by area. Each line is one issue and the issue holds the detail.
 
-**The app**
+### The app
 
 - [Rename the Streamlit app so it serves at genggam.streamlit.app](https://github.com/irvan-putra/genggam/issues/3)
 
-**Coverage and checks**
+### Coverage and checks
 
 - [Coverage: measure the phone-sensor demo in a real browser, and close the gap](https://github.com/irvan-putra/genggam/issues/1)
 - [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/genggam/issues/2)
