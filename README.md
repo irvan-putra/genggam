@@ -162,7 +162,6 @@ Open work, grouped by area. Each line is one issue and the issue holds the detai
 ### Coverage and checks
 
 - [Coverage: measure the phone-sensor demo in a real browser, and close the gap](https://github.com/irvan-putra/genggam/issues/1)
-- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/genggam/issues/2)
 
 ## Authorship
 
